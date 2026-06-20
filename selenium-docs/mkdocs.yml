@@ -1,0 +1,15 @@
+site_name: Selenium WebDriver Docs
+
+theme:
+  name: material
+
+markdown_extensions:
+  - admonition
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.superfences
+
+nav:
+  - Inicio: index.md
+  - Instalación: instalacion.md
+  - Ejemplos: ejemplos.md
